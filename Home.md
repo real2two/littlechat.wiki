@@ -9,7 +9,8 @@ Minichat is a simple chat program built with QB64 that routes messages through a
 page coming soon
 
 ### Settings file
-page coming soon
+You can view information about the settings file here:
+[Settings File](https://github.com/real2two/minichat/wiki/Settings-File)
 
 ### Extra Help
 If you need help with anything, feel free to join our [discord server](https://discord.gg/TwM5uAm). We'll try our best to help you.
