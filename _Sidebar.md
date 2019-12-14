@@ -1,1 +1,1 @@
-Need help? Chat with us in the ![Minichat Discord Server](https://discord.gg/9Hwuzdf).
+Need help? Chat with us in the [Minichat Discord Server](https://discord.gg/9Hwuzdf).
