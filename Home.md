@@ -7,11 +7,11 @@ Minichat is a simple chat program built with QB64 that routes messages through a
 
 ### Setting up the host server
 You can view information about the host server here:
-[Settings File](https://github.com/real2two/minichat/wiki/Configuring-the-host)
+[Configuring the host](https://github.com/real2two/minichat/wiki/Configuring-the-host)
 
 ### Settings file
 You can view information about the settings file here:
-[Settings File](https://github.com/real2two/minichat/wiki/Client-Settings-File)
+[Client Settings File](https://github.com/real2two/minichat/wiki/Client-Settings-File)
 
 ### Extra Help
 If you need help with anything, feel free to join our [discord server](https://discord.gg/TwM5uAm). We'll try our best to help you.
