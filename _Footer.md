@@ -1,1 +1,1 @@
-Accuracy of documentation is not guaranteed, and is maintained by the community.
+Accuracy of documentation is not guaranteed, and is maintained by the community. | For the most up to date information please visit our [GitLab Repository](https://gitlab.com/noahmarshall12/minichat/-/wikis/home).
