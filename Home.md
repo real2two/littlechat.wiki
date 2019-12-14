@@ -6,7 +6,8 @@
 Minichat is a simple chat program built with QB64 that routes messages through a host server, allowing you to chat with people securely. Optionally, messages can be relayed through a Discord bot; if that's your thing.
 
 ### Setting up the host server
-page coming soon
+You can view information about the host server here:
+[Settings File](https://github.com/real2two/minichat/wiki/Configuring-the-host)
 
 ### Settings file
 You can view information about the settings file here:
