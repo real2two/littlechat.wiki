@@ -10,7 +10,7 @@ page coming soon
 
 ### Settings file
 You can view information about the settings file here:
-[Settings File](https://github.com/real2two/minichat/wiki/Settings-File)
+[Settings File](https://github.com/real2two/minichat/wiki/Client-Settings-File)
 
 ### Extra Help
 If you need help with anything, feel free to join our [discord server](https://discord.gg/TwM5uAm). We'll try our best to help you.
