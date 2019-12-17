@@ -1,3 +1,5 @@
+> **[!] This page is outdated!** Please contribute changes to make our documentation better.
+
 ## Configuring Minichat
 Currently, all of Minichat's configuration happens in the `settings.txt` file. This file is required for the program to operate, and follows a strict syntax.
 
