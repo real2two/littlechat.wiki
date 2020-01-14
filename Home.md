@@ -1,3 +1,5 @@
+*I'm adding the [Revenact](https://revenact.io/threads/minichat-a-simple-irc-like-chat-program-deleted.1231/) link here to prove I, the program owner and creator, own the program.*
+
 ![](https://i.vgy.me/IcwEjs.png)
 
 ***
