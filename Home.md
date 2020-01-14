@@ -1,4 +1,4 @@
-*I'm adding the [Revenact](https://revenact.io/resources/minichat-a-simple-irc-like-chat-program.202/) link here to prove I, the program owner and creator, own the program.*
+*This wiki has not been updated. The program used to be called Mini-Chat, but because there is a website with that name already, I changed it to Minichat.
 
 ![](https://i.vgy.me/IcwEjs.png)
 
